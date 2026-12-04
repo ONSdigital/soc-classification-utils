@@ -7472,7 +7472,7 @@ files = [
 
 [[package]]
 name = "survey-assist-utils"
-version = "0.0.9"
+version = "0.0.11"
 description = "Utility module for Survey Assist"
 optional = false
 python-versions = "^3.12"
@@ -7489,8 +7489,8 @@ google-cloud-storage = "^3.9.0"
 [package.source]
 type = "git"
 url = "https://github.com/ONSdigital/survey-assist-utils.git"
-reference = "v0.0.9"
-resolved_reference = "0d95e3aea62dc8d182161899fb3d617e041fe188"
+reference = "v0.0.11"
+resolved_reference = "51837e72e07ad261021f4d1131f3a1f266417925"
 
 [[package]]
 name = "sympy"
@@ -9127,4 +9127,4 @@ cffi = ["cffi (>=1.11)"]
 [metadata]
 lock-version = "2.1"
 python-versions = "^3.12"
-content-hash = "0811821244f19cfc64e69302ccc3726056edc8b562f0a13ca81f6b6dd72ff2a1"
+content-hash = "a5ef0685f59787837aee36be3a5691516e48aa78642653ae0ff194ff41025fed"
